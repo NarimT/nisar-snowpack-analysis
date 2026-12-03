@@ -1,0 +1,25 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw satellite imagery
+*.h5
+*.hdf
+*.hdf5
+/data/nisar/
+/data/ancillary/modis/
+
+# Local backups and editor files
+/outputs_backup/
+*_backup.ipynb
+.DS_Store
+.vscode/
+
+# Credentials and local settings
+.env
+.env.*
+.netrc
+*.pem

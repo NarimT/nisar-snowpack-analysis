@@ -1,0 +1,4 @@
+Cycle,Date,Rows,Columns,EPSG,Pixel X (m),Pixel Y (m),HH,HV,Mask
+034,20261101,35640,36000,32612,10.0,10.0,True,True,True
+035,20261113,35640,36000,32612,10.0,10.0,True,True,True
+036,20261125,35640,36000,32612,10.0,10.0,True,True,True
