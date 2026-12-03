@@ -2,7 +2,7 @@
 
 Analysis of early-season snowpack changes in Gallatin Valley, Montana, using NISAR L-band radar, MODIS snow cover and SNOTEL observations. The project also proposes a methodology for spring surface soil moisture estimation at 60 m pixel spacing using NISAR and SMAP.
 
-[Technical report (PDF)](NISAR_Report_Concise.pdf) · [Analysis notebook](notebooks/01_nisar_analysis.ipynb)
+ [Analysis notebook](notebooks/01_nisar_analysis.ipynb)
 
 ## Study area and data
 
