@@ -114,4 +114,4 @@ Open `notebooks/01_nisar_analysis.ipynb`, select the project environment and run
 
 ## Author
 
-Nariman Tursaliev — M2 Data Science and AI, Télécom SudParis.
+Nariman Tursaliev 
